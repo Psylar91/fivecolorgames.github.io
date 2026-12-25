@@ -17,7 +17,7 @@
     ko: {
       title: "FiveColorGames 게임",
       heading: "게임 목록",
-      lead: "FiveColorGames의 모바일 퍼즐 게임을 Google Play에서 받아 보세요.",
+      lead: "FiveColorGames의 모바일 게임을 Google Play에서 받아 보세요.",
       button: "Google Play에서 받기",
       buttonLabel: function (name) { return name + " Google Play에서 받기"; },
       iconAlt: function (name) { return name + " 아이콘"; },
@@ -30,7 +30,7 @@
     en: {
       title: "FiveColorGames Games",
       heading: "Our games",
-      lead: "Get FiveColorGames mobile puzzle games on Google Play.",
+      lead: "Get FiveColorGames mobile games on Google Play.",
       button: "Get it on Google Play",
       buttonLabel: function (name) { return "Get " + name + " on Google Play"; },
       iconAlt: function (name) { return name + " icon"; },
